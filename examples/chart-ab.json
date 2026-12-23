@@ -1,0 +1,107 @@
+[
+  {
+    "right_edge": 410,
+    "mode": "fixed",
+    "px": 22,
+    "spill": true,
+    "ms": 21.88
+  },
+  {
+    "right_edge": 410,
+    "mode": "shrink",
+    "px": 12,
+    "spill": false,
+    "ms": 26.34
+  },
+  {
+    "right_edge": 410,
+    "mode": "semantic",
+    "px": 20,
+    "spill": false,
+    "ms": 92.42
+  },
+  {
+    "right_edge": 480,
+    "mode": "fixed",
+    "px": 22,
+    "spill": true,
+    "ms": 22.08
+  },
+  {
+    "right_edge": 480,
+    "mode": "shrink",
+    "px": 14,
+    "spill": false,
+    "ms": 25.74
+  },
+  {
+    "right_edge": 480,
+    "mode": "semantic",
+    "px": 20,
+    "spill": false,
+    "ms": 59.67
+  },
+  {
+    "right_edge": 550,
+    "mode": "fixed",
+    "px": 22,
+    "spill": true,
+    "ms": 21.99
+  },
+  {
+    "right_edge": 550,
+    "mode": "shrink",
+    "px": 16,
+    "spill": false,
+    "ms": 24.67
+  },
+  {
+    "right_edge": 550,
+    "mode": "semantic",
+    "px": 20,
+    "spill": false,
+    "ms": 58.34
+  },
+  {
+    "right_edge": 620,
+    "mode": "fixed",
+    "px": 22,
+    "spill": true,
+    "ms": 22.61
+  },
+  {
+    "right_edge": 620,
+    "mode": "shrink",
+    "px": 18,
+    "spill": false,
+    "ms": 23.38
+  },
+  {
+    "right_edge": 620,
+    "mode": "semantic",
+    "px": 20,
+    "spill": false,
+    "ms": 61.26
+  },
+  {
+    "right_edge": 680,
+    "mode": "fixed",
+    "px": 22,
+    "spill": true,
+    "ms": 22.29
+  },
+  {
+    "right_edge": 680,
+    "mode": "shrink",
+    "px": 20,
+    "spill": false,
+    "ms": 23.08
+  },
+  {
+    "right_edge": 680,
+    "mode": "semantic",
+    "px": 20,
+    "spill": false,
+    "ms": 58.57
+  }
+]

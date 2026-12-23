@@ -1,0 +1,5 @@
+{
+ "source":"carbon.png", "protect":[[0,52,850,600],[690,0,850,52]],
+ "labels":[{"id":"title","font":"C:/Windows/Fonts/msyh.ttc","px":26,"min":22,"align":"left","box":[12,14,410,55],"erase":[12,14,410,51],"text":["人均二氧化碳排放量"],"parts":[["人均","二氧化碳","排放量"]],"ink":"#303030","bg":"white"}],
+ "approved_moves":[{"title":[12,14,410,51]}]
+}

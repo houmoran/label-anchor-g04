@@ -1,0 +1,62 @@
+[
+  {
+    "position": [
+      30,
+      80
+    ],
+    "method": "sample",
+    "ms": 1.47,
+    "pixels": 863,
+    "mae": 19.9
+  },
+  {
+    "position": [
+      30,
+      80
+    ],
+    "method": "directional",
+    "ms": 28.99,
+    "pixels": 863,
+    "mae": 4.404
+  },
+  {
+    "position": [
+      175,
+      245
+    ],
+    "method": "sample",
+    "ms": 1.57,
+    "pixels": 863,
+    "mae": 10.613
+  },
+  {
+    "position": [
+      175,
+      245
+    ],
+    "method": "directional",
+    "ms": 28.56,
+    "pixels": 863,
+    "mae": 3.07
+  },
+  {
+    "position": [
+      300,
+      390
+    ],
+    "method": "sample",
+    "ms": 1.55,
+    "pixels": 863,
+    "mae": 3.622
+  },
+  {
+    "position": [
+      300,
+      390
+    ],
+    "method": "directional",
+    "ms": 29.27,
+    "pixels": 863,
+    "mae": 1.327
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "case_id":"dual-axis-A",
+  "targets":{"A":["颗粒浓度","Particle concentration (5 μM)"],"B":["温度","Temperature (°C)"]},
+  "output_contract":{"required_fields":["case_id","image","label_checks","rendering","evidence"]}
+}

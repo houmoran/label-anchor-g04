@@ -13,7 +13,19 @@ def fit(row):
     x,y,r,b = row['box']
     w,h = r-x-4,b-y-4
     for size in range(row['px'], row['min']-1, -1):
-        f = ImageFont.truetype(row['font'],size,index=row.get('index',0))
+        try:
+            f = ImageFont.truetype(row['font'],size,index=row.get('index',0))
+        except OSError as exc:
+            raise ValueError(f"{row['id']} cannot load font {row['font']}") from exc
+        if size==row['px']:
+            def glyph(ch):
+                mask=f.getmask(ch,mode='L')
+                return mask.size,bytes(mask)
+            missing=glyph('\U0010ffff')
+            for ch in set(''.join(row['text'])):
+                if not ch.isspace():
+                    shape=glyph(ch)
+                    require(shape!=missing and any(shape[1]),f"{row['id']} suspect glyph U+{ord(ch):04X}")
         lines = []
         for text,parts in zip(row['text'],row['parts'],strict=True):
             require(text and parts and all(parts) and ''.join(parts)==text, 'parts mismatch: '+row['id'])
@@ -44,6 +56,10 @@ def render(p):
     out = src.copy()
     used = Image.new('L',src.size)
     allowed = used.copy()
+    locked = used.copy()
+    if 'lock_mask' in p:
+        locked=Image.open(p['lock_mask']).convert('L').point(lambda v:255 if v else 0)
+        require(locked.size==src.size,'lock size')
     report = []
     def rect(q):
         x,y,r,b=q
@@ -71,6 +87,8 @@ def render(p):
         else:
             patch = Image.open(p['clean']).convert('RGBA')
             require(patch.size==src.size,'clean size')
+        mask=ImageChops.subtract(mask,locked)
+        require(mask.getbbox(),'empty erase '+ident)
         out.paste(patch,(0,0),mask)
         layer = Image.new('RGBA',src.size)
         lines = list(fit(row))
@@ -80,7 +98,10 @@ def render(p):
         boxmask = Image.new('L',src.size)
         ImageDraw.Draw(boxmask).rectangle(rect(row['box']),255)
         require(alpha.getbbox() and not ImageChops.subtract(alpha,boxmask).getbbox(),'overflow '+ident)
+        require(not ImageChops.multiply(alpha,locked).getbbox(),'protected stroke '+ident)
+        before=out.crop(row['box'])
         out.alpha_composite(layer)
+        require(before.tobytes()!=out.crop(row['box']).tobytes(),'invisible text '+ident)
         allowed = ImageChops.lighter(allowed,ImageChops.lighter(mask,alpha))
         report.append(dict(id=ident,target=row['text'],lines=[t for t,_,_ in lines],px=font.size,ink_box=alpha.getbbox()))
     require(report,'empty plan')

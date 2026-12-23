@@ -1,0 +1,5 @@
+{
+ "turn_ccw":1,"source":"in1.png","output":"corrected.png","audit":"review.json",
+ "protect":[[0,80,480,260]],
+ "labels":[{"id":"y","font":"C:/Windows/Fonts/msyh.ttc","box":[30,5,450,78],"erase":[155,9,340,70],"text":["Pressure (kPa)"],"parts":[["Pressure ","(kPa)"]],"bg":"white","ink":"black","px":30,"min":24}]
+}

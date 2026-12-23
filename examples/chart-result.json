@@ -1,0 +1,37 @@
+{
+  "case_id": "owid-title-zh",
+  "image": "figure.png",
+  "label_checks": [
+    {
+      "id": "title",
+      "target": [
+        "人均二氧化碳排放量"
+      ],
+      "lines": [
+        "人均二氧化碳排放量"
+      ],
+      "px": 26,
+      "ink_box": [
+        14,
+        19,
+        248,
+        46
+      ],
+      "matches_table": true
+    }
+  ],
+  "evidence": {
+    "outside_changed": 0,
+    "sha256": "dbd750506c6900f7dbaa695c469535eccd56f96971237f2c890a4abc9003c077"
+  },
+  "sources": [
+    "carbon.png"
+  ],
+  "rendering": {
+    "backend": "Pillow",
+    "previews": [
+      "figure.png"
+    ],
+    "status": "ok"
+  }
+}

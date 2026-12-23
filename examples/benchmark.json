@@ -1,0 +1,112 @@
+{
+  "pillow": "12.3.0",
+  "font": [
+    "Microsoft YaHei",
+    "Regular"
+  ],
+  "input_sha256": "78739619d11f7eb9c165bb5d2efd4772cee557812ec847532dbb1d92ef71f577",
+  "runs": [
+    {
+      "mode": "flat_shrink",
+      "texture_error_pixels": 7220,
+      "labels": [
+        {
+          "id": "L",
+          "target": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "lines": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "px": 16,
+          "ink_box": [
+            34,
+            175,
+            241,
+            209
+          ]
+        }
+      ],
+      "outside_changed": 0
+    },
+    {
+      "mode": "flat_semantic",
+      "texture_error_pixels": 7220,
+      "labels": [
+        {
+          "id": "L",
+          "target": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "lines": [
+            "月球表面纹理",
+            "Lunar surface",
+            "texture detail"
+          ],
+          "px": 24,
+          "ink_box": [
+            61,
+            155,
+            213,
+            229
+          ]
+        }
+      ],
+      "outside_changed": 0
+    },
+    {
+      "mode": "masked_shrink",
+      "texture_error_pixels": 0,
+      "labels": [
+        {
+          "id": "L",
+          "target": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "lines": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "px": 16,
+          "ink_box": [
+            34,
+            175,
+            241,
+            209
+          ]
+        }
+      ],
+      "outside_changed": 0
+    },
+    {
+      "mode": "masked_semantic",
+      "texture_error_pixels": 0,
+      "labels": [
+        {
+          "id": "L",
+          "target": [
+            "月球表面纹理",
+            "Lunar surface texture detail"
+          ],
+          "lines": [
+            "月球表面纹理",
+            "Lunar surface",
+            "texture detail"
+          ],
+          "px": 24,
+          "ink_box": [
+            61,
+            155,
+            213,
+            229
+          ]
+        }
+      ],
+      "outside_changed": 0
+    }
+  ]
+}
